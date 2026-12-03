@@ -1,0 +1,21 @@
+classDiagram
+class Student {
+-String name
+-int marks
++Student(String name, int marks)
++String getName()
++int getMarks()
+}
+
+    class ResultCalculator {
+        +double calculatePercentage(int marks)
+        +String checkResult(int marks)
+    }
+
+    class Main {
+        +main(String[] args)
+    }
+
+    Main ..> Student : creates
+    Main ..> ResultCalculator : uses
+    ResultCalculator ..> Student : calculates result for
