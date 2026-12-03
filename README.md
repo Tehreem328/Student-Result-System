@@ -75,4 +75,4 @@ The UML Class Diagram shows the structure of the Student Result System. It conta
 - **ResultCalculator:** Calculates percentage and checks pass or fail result.
 - **Main:** Runs the program and uses the other classes.
 
-<img src="diagram/class-diagram.png" width="600">
+<img src="diagram/class-diagram.png" width="400">
